@@ -1,1 +1,3 @@
-title: Welcome to Sal's blog!  Home of SAL NOTES.
+---
+title: Welcome to Sal's blog!
+---
